@@ -1,102 +1,127 @@
 # 🤖 AI Content Repurposing Automation
 
-Turn one blog article into **21 ready-to-edit social media content variations** with **n8n** and **Google Gemini** — then receive the complete content pack directly in your inbox. ✨
+<p align="center">
+  <img src="assets/content-repurposing-banner.svg" alt="AI Content Repurposing Automation — One article, 21 content variations" width="100%" />
+</p>
 
-## 🌟 Overview
+<p align="center">
+  <strong>Turn one blog article into a complete, multi-platform content pack — automatically.</strong>
+</p>
 
-Creating platform-specific content from a single article can be repetitive and time-consuming. This workflow automates the process: submit a blog URL, extract the article text, generate tailored content with an AI agent, and receive the results in a formatted email.
-
-## 🚀 Key Features
-
-- 🔗 **Blog URL input** through an n8n form trigger.
-- 🌐 **Automatic webpage extraction** using HTTP Request and HTML extraction.
-- 🧠 **AI-powered content generation** using Google Gemini through the n8n AI Agent.
-- 📱 **Seven content formats**, each generated in three tones:
-  - 💼 LinkedIn Post
-  - 📸 Instagram Caption
-  - 🎨 Instagram Post Idea
-  - 🎬 Instagram Reel Idea
-  - 🎤 Instagram Reel Script
-  - 🧵 Twitter/X Thread
-  - 💬 WhatsApp Message
-- 🎭 **Three distinct tones:** Professional, Friendly, and Persuasive.
-- 📧 **Formatted Gmail delivery** of the generated content.
-
-## ⚙️ Workflow
-
-```text
-🔗 Blog URL Submission
-        |
-        v
-   🌐 HTTP Request
-        |
-        v
-  📄 HTML Extraction
-        |
-        v
-     🧠 AI Agent
-   (Google Gemini)
-        |
-        v
-  ✨ 21 Content Variations
-        |
-        v
-   📧 Gmail Delivery
-```
-
-## 🧰 Technologies Used
-
-| Technology | Purpose |
-|---|---|
-| ⚙️ **n8n** | Workflow automation |
-| 🧠 **Google Gemini** | AI-powered content generation |
-| 🌐 **HTTP Request** | Webpage retrieval |
-| 📄 **HTML Extract** | Article text extraction |
-| 📧 **Gmail** | Email delivery |
-
-## 🔍 How It Works
-
-1. 🔗 Submit a publicly accessible blog article URL through the workflow form.
-2. 🌐 The HTTP Request node retrieves the webpage.
-3. 📄 The HTML node extracts the page's body text for processing.
-4. 🧠 The AI Agent uses Google Gemini to create seven content formats in three tones.
-5. 📧 The generated HTML-formatted content is sent to the configured Gmail address.
-
-## 📦 Workflow Export
-
-Want to explore or use the n8n workflow? The sanitized JSON export is available below:
-
-👉 **[Download the n8n Workflow JSON](workflow/content-repurposing-workflow.json)**
-
-### 🛠️ Import & Setup
-
-1. Download the JSON workflow file.
-2. In n8n, import the workflow from the downloaded JSON file.
-3. Configure your own Google Gemini and Gmail credentials in the relevant nodes.
-4. Replace `YOUR_EMAIL_ADDRESS` in the Gmail node with your preferred recipient address.
-5. Review the workflow settings, test it with a blog URL, and activate it when ready.
-
-> 🔐 **Security note:** The shared export does not contain the original account credential references or personal recipient email. Never commit API keys, access tokens, passwords, OAuth secrets, or private webhook URLs.
-
-## 📌 Scope & Limitations
-
-- The source webpage must be publicly accessible and contain extractable text.
-- Review generated content for accuracy and adapt it before publishing.
-- WhatsApp messages are generated as one of the content formats; automated WhatsApp delivery is not configured in the current version.
-
-## 🔮 Future Improvements
-
-- 📲 Add an optional WhatsApp Business Platform integration.
-- 🌍 Support additional content platforms and output formats.
-- 🧩 Improve handling for webpages with complex layouts.
-- 🎛️ Add options to customize tone, audience, and content length.
-
-## 📊 Project Status
-
-- **Version:** 1.1
-- **Status:** Core workflow implemented and successfully tested with Gmail delivery.
-- **Included:** Sanitized n8n workflow export.
+<p align="center">
+  <img src="https://img.shields.io/badge/n8n-Workflow_Automation-EA4B71?logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Gemini-Generative_AI-8E75B2?logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/Outputs-21_Variations-16A085" />
+  <img src="https://img.shields.io/badge/Delivery-Gmail-EA4335?logo=gmail&logoColor=white" />
+</p>
 
 ---
 
-💡 *Built with n8n and Google Gemini.*
+## 🌟 What it does
+
+Creating content for several social platforms from the same source article can take time. This project automates the first-draft process with **n8n and Google Gemini**.
+
+Submit a publicly accessible blog URL. The workflow retrieves the page, extracts its text, asks an AI agent to repurpose the material into platform-specific formats and sends the generated content pack to your inbox.
+
+**One source article → 7 content formats → 3 writing tones → 21 variations.**
+
+## ✨ What gets generated?
+
+| Platform / format | What the workflow creates |
+|---|---|
+| 💼 LinkedIn | Professional-style post |
+| 📸 Instagram | Caption |
+| 🎨 Instagram | Post idea |
+| 🎬 Instagram | Reel idea |
+| 🎤 Instagram | Reel script |
+| 🧵 Twitter / X | Thread |
+| 💬 WhatsApp | Shareable message |
+
+Each format is generated in three tones:
+
+- **Professional** — clear, polished and informative
+- **Friendly** — conversational and approachable
+- **Persuasive** — engaging and action-oriented
+
+The generated content is a starting point: review facts, adapt the wording and tailor it to the audience before publishing.
+
+## 🔄 Workflow architecture
+
+```mermaid
+flowchart TD
+    A[Submit Blog URL] --> B[HTTP Request]
+    B --> C[Extract Article Text]
+    C --> D[AI Agent]
+    E[Google Gemini] --> D
+    D --> F[7 Content Formats]
+    F --> G[3 Tones per Format]
+    G --> H[21 Content Variations]
+    H --> I[Format Email]
+    I --> J[Gmail Delivery]
+```
+
+## 🧩 How it works
+
+1. **Submit a URL** through the n8n form trigger.
+2. **Fetch the webpage** using the HTTP Request node.
+3. **Extract the article text** from the page HTML.
+4. **Generate content** with an n8n AI Agent connected to Google Gemini.
+5. **Prepare the content pack** with seven formats in three tones.
+6. **Deliver the results** as a formatted email through Gmail.
+
+## 🛠️ Built with
+
+| Tool / node | Purpose |
+|---|---|
+| n8n | Orchestrates the end-to-end workflow |
+| Form Trigger | Collects the source blog URL |
+| HTTP Request | Retrieves the source webpage |
+| HTML Extract | Extracts readable article content |
+| AI Agent | Coordinates the content-generation task |
+| Google Gemini | Generates platform-specific drafts |
+| Gmail | Delivers the formatted content pack |
+
+## 📦 Try the workflow
+
+The repository includes a sanitized n8n workflow export:
+
+**[➡️ Open the workflow JSON](workflow/content-repurposing-workflow.json)**
+
+### Import and configure
+
+1. Download or open the workflow JSON from this repository.
+2. In your n8n workspace, choose **Import from File** and select the JSON.
+3. Configure your own Google Gemini credentials in the relevant AI/model node.
+4. Configure your own Gmail credentials and set the intended recipient in the email node.
+5. Review the workflow, test it with a public article URL and confirm the output before enabling it for regular use.
+
+> **Credential safety:** The shared workflow export is sanitized. Add credentials through n8n's credential manager; do not place API keys, OAuth tokens, passwords or private webhook URLs in the workflow file or Git repository.
+
+## 📌 Scope & limitations
+
+- The source webpage must be publicly accessible.
+- Extraction quality depends on the webpage structure and the text available to the workflow.
+- The generated drafts may contain inaccuracies or omit context; human review is essential.
+- WhatsApp content is generated as a text format. Automated WhatsApp message delivery is not part of the current workflow.
+- The workflow sends the content pack through Gmail; it does not automatically publish posts to social platforms.
+
+## 🔮 Possible next steps
+
+- Add configurable audience, tone and content-length inputs.
+- Support more platforms and content formats.
+- Improve extraction for complex article layouts.
+- Add optional approval and editing steps before email delivery.
+- Explore publishing integrations with appropriate platform permissions.
+
+## 📊 Project status
+
+- **Version:** 1.1
+- **Status:** Core workflow implemented and tested with Gmail delivery
+- **Workflow export:** Sanitized JSON included in the repository
+
+---
+
+<p align="center">
+  <strong>Less repetitive formatting. More time for the ideas.</strong><br/>
+  Built with n8n + Google Gemini ✨
+</p>
