@@ -17,7 +17,7 @@
 
 ---
 
-## 🌟 What it does
+## 🌟💡 What it does
 
 Creating content for several social platforms from the same source article can take time. This project automates the first-draft process with **n8n and Google Gemini**.
 
@@ -25,7 +25,7 @@ Submit a publicly accessible blog URL. The workflow retrieves the page, extracts
 
 **One source article → 7 content formats → 3 writing tones → 21 variations.**
 
-## ✨ What gets generated?
+## ✨📱 What gets generated?
 
 | Platform / format | What the workflow creates |
 |---|---|
@@ -37,15 +37,17 @@ Submit a publicly accessible blog URL. The workflow retrieves the page, extracts
 | 🧵 Twitter / X | Thread |
 | 💬 WhatsApp | Shareable message |
 
+### 🎭 Three writing tones
+
 Each format is generated in three tones:
 
 - **Professional** — clear, polished and informative
 - **Friendly** — conversational and approachable
 - **Persuasive** — engaging and action-oriented
 
-The generated content is a starting point: review facts, adapt the wording and tailor it to the audience before publishing.
+💡 The generated content is a starting point: review facts, adapt the wording and tailor it to the audience before publishing.
 
-## 🔄 Workflow architecture
+## 🔄🗺️ Workflow architecture
 
 ```mermaid
 flowchart TD
@@ -60,34 +62,34 @@ flowchart TD
     I --> J[Gmail Delivery]
 ```
 
-## 🧩 How it works
+## 🧩⚙️ How it works
 
-1. **Submit a URL** through the n8n form trigger.
-2. **Fetch the webpage** using the HTTP Request node.
-3. **Extract the article text** from the page HTML.
-4. **Generate content** with an n8n AI Agent connected to Google Gemini.
-5. **Prepare the content pack** with seven formats in three tones.
-6. **Deliver the results** as a formatted email through Gmail.
+1. 🔗 **Submit a URL** through the n8n form trigger.
+2. 🌐 **Fetch the webpage** using the HTTP Request node.
+3. 📄 **Extract the article text** from the page HTML.
+4. 🧠 **Generate content** with an n8n AI Agent connected to Google Gemini.
+5. ✨ **Prepare the content pack** with seven formats in three tones.
+6. 📩 **Deliver the results** as a formatted email through Gmail.
 
-## 🛠️ Built with
+## 🛠️🧰 Built with
 
-| Tool / node | Purpose |
+| ⚙️ Tool / node | 🎯 Purpose |
 |---|---|
-| n8n | Orchestrates the end-to-end workflow |
-| Form Trigger | Collects the source blog URL |
-| HTTP Request | Retrieves the source webpage |
-| HTML Extract | Extracts readable article content |
-| AI Agent | Coordinates the content-generation task |
-| Google Gemini | Generates platform-specific drafts |
-| Gmail | Delivers the formatted content pack |
+| 🔁 n8n | Orchestrates the end-to-end workflow |
+| 📝 Form Trigger | Collects the source blog URL |
+| 🌐 HTTP Request | Retrieves the source webpage |
+| 📄 HTML Extract | Extracts readable article content |
+| 🤖 AI Agent | Coordinates the content-generation task |
+| 🧠 Google Gemini | Generates platform-specific drafts |
+| 📧 Gmail | Delivers the formatted content pack |
 
-## 📦 Try the workflow
+## 📦🚀 Try the workflow
 
-The repository includes a sanitized n8n workflow export:
+📦 The repository includes a sanitized n8n workflow export:
 
-**[➡️ Open the workflow JSON](workflow/content-repurposing-workflow.json)**
+**[📥 Open the workflow JSON](workflow/content-repurposing-workflow.json)**
 
-### Import and configure
+### 🚀 Import and configure
 
 1. Download or open the workflow JSON from this repository.
 2. In your n8n workspace, choose **Import from File** and select the JSON.
@@ -97,7 +99,7 @@ The repository includes a sanitized n8n workflow export:
 
 > **Credential safety:** The shared workflow export is sanitized. Add credentials through n8n's credential manager; do not place API keys, OAuth tokens, passwords or private webhook URLs in the workflow file or Git repository.
 
-## 📌 Scope & limitations
+## 📌⚠️ Scope & limitations
 
 - The source webpage must be publicly accessible.
 - Extraction quality depends on the webpage structure and the text available to the workflow.
@@ -105,19 +107,19 @@ The repository includes a sanitized n8n workflow export:
 - WhatsApp content is generated as a text format. Automated WhatsApp message delivery is not part of the current workflow.
 - The workflow sends the content pack through Gmail; it does not automatically publish posts to social platforms.
 
-## 🔮 Possible next steps
+## 🔮🚀 Possible next steps
 
-- Add configurable audience, tone and content-length inputs.
-- Support more platforms and content formats.
-- Improve extraction for complex article layouts.
-- Add optional approval and editing steps before email delivery.
-- Explore publishing integrations with appropriate platform permissions.
+- 🎛️ Add configurable audience, tone and content-length inputs.
+- 🌐 Support more platforms and content formats.
+- 🧠 Improve extraction for complex article layouts.
+- ✅ Add optional approval and editing steps before email delivery.
+- 🔗 Explore publishing integrations with appropriate platform permissions.
 
-## 📊 Project status
+## 📊✅ Project status
 
-- **Version:** 1.1
-- **Status:** Core workflow implemented and tested with Gmail delivery
-- **Workflow export:** Sanitized JSON included in the repository
+- 🏷️ **Version:** 1.1
+- ✅ **Status:** Core workflow implemented and tested with Gmail delivery
+- 📦 **Workflow export:** Sanitized JSON included in the repository
 
 ---
 
