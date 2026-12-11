@@ -37,13 +37,13 @@ Submit a publicly accessible blog URL. The workflow retrieves the page, extracts
 | 🧵 Twitter / X | Thread |
 | 💬 WhatsApp | Shareable message |
 
-### 🎭 Three writing tones
+### ✨ 🎭 Three writing tones
 
 Each format is generated in three tones:
 
-- **Professional** — clear, polished and informative
-- **Friendly** — conversational and approachable
-- **Persuasive** — engaging and action-oriented
+- ✨ **Professional** — clear, polished and informative
+- ✨ **Friendly** — conversational and approachable
+- ✨ **Persuasive** — engaging and action-oriented
 
 💡 The generated content is a starting point: review facts, adapt the wording and tailor it to the audience before publishing.
 
@@ -101,24 +101,24 @@ flowchart TD
 
 ## 📌⚠️ Scope & limitations
 
-- The source webpage must be publicly accessible.
-- Extraction quality depends on the webpage structure and the text available to the workflow.
-- The generated drafts may contain inaccuracies or omit context; human review is essential.
-- WhatsApp content is generated as a text format. Automated WhatsApp message delivery is not part of the current workflow.
-- The workflow sends the content pack through Gmail; it does not automatically publish posts to social platforms.
+- ✨ The source webpage must be publicly accessible.
+- ✨ Extraction quality depends on the webpage structure and the text available to the workflow.
+- ✨ The generated drafts may contain inaccuracies or omit context; human review is essential.
+- ✨ WhatsApp content is generated as a text format. Automated WhatsApp message delivery is not part of the current workflow.
+- ✨ The workflow sends the content pack through Gmail; it does not automatically publish posts to social platforms.
 
 ## 🔮🚀 Possible next steps
 
 - 🎛️ Add configurable audience, tone and content-length inputs.
-- 🌐 Support more platforms and content formats.
+- ✨ 🌐 Support more platforms and content formats.
 - 🧠 Improve extraction for complex article layouts.
-- ✅ Add optional approval and editing steps before email delivery.
-- 🔗 Explore publishing integrations with appropriate platform permissions.
+- ✨ ✅ Add optional approval and editing steps before email delivery.
+- ✨ 🔗 Explore publishing integrations with appropriate platform permissions.
 
 ## 📊✅ Project status
 
 - 🏷️ **Version:** 1.1
-- ✅ **Status:** Core workflow implemented and tested with Gmail delivery
+- ✨ ✅ **Status:** Core workflow implemented and tested with Gmail delivery
 - 📦 **Workflow export:** Sanitized JSON included in the repository
 
 ---
